@@ -26,12 +26,14 @@ Esta es una Pokédex digital que te permite:
 
 La carpeta `[id]` en Next.js permite crear rutas dinámicas, así cada Pokémon tiene su propia página.
 
-## Cómo ejecutar
-
 ```bash
 npm install
+npm run dev
+```
 
+Luego abre [http://localhost:3000](http://localhost:3000)
 
-## Disponible
+## Desplegado en:
 
 Disponible en Vercel: [my-app-pokemon-api.vercel.app](https://my-app-pokemon-api.vercel.app)
+
