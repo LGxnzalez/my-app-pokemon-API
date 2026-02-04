@@ -1,8 +1,8 @@
-# 📱 Pokédex App
+# Pokédex App
 
 Una aplicación web para explorar Pokémon usando datos de la [PokeAPI](https://pokeapi.co/).
 
-## 
+## QUE ES?
 
 Esta es una Pokédex digital que te permite:
 - Ver una lista de Pokémon con sus imágenes y tipos
@@ -26,7 +26,7 @@ Esta es una Pokédex digital que te permite:
 
 La carpeta `[id]` en Next.js permite crear rutas dinámicas, así cada Pokémon tiene su propia página.
 
-## 🚀 Cómo ejecutar
+## Cómo ejecutar
 
 ```bash
 npm install
